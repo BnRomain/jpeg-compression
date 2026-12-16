@@ -43,7 +43,7 @@ These copies are patched to compute buffer sizes with `size_t` (CodeQL rule `cpp
 ## Security Measures
 
 * **CodeQL** code scanning on Python, C/C++ and GitHub Actions for every pull request and every push to `main`.
-* **Dependabot** version updates for the Python dependencies (pinned in `python/requirements*.txt`) and the GitHub Actions, plus Dependabot security updates. Patch and minor updates are merged automatically only once the required checks of `main` have passed.
+* **Dependabot** version updates for the Python dependencies (pinned in `python/requirements*.txt`) and the GitHub Actions, plus Dependabot security updates. Every update, major ones included, is merged automatically, and only once the required checks of `main` have passed.
 * **Dependency review** blocks pull requests that introduce dependencies with known vulnerabilities of moderate severity or higher.
 * **Secret scanning** with push protection.
 * **Sanitizers**: the C++ unit tests run under AddressSanitizer and UndefinedBehaviorSanitizer in CI.
