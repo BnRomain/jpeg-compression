@@ -1,1 +1,7 @@
 * @BnRomain
+
+# Files that Dependabot updates have no owner: its pull requests request
+# no review and merge on their own once the required checks pass.
+/python/requirements*.txt
+/cpp/requirements-ci.txt
+/.github/workflows/
